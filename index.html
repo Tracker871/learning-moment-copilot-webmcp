@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Learning Moment Copilot</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#learning-task">Skip to the learning task</a>
+  <header class="site-header">
+    <div class="brand-block">
+      <p class="eyebrow">Field note · guided practice</p>
+      <h1>Learning Moment Copilot</h1>
+      <p class="product-promise"><strong>The child keeps the thinking. The agent keeps the learning moment moving.</strong><span>A guided workspace for ages 10–12, with no final-answer reveal.</span></p>
+    </div>
+    <div class="connection-card" aria-live="polite">
+      <span id="connection-dot" class="connection-dot" aria-hidden="true"></span>
+      <div>
+        <strong id="connection-status">Preview mode</strong>
+        <span id="connection-detail">Checking for WebMCP tools…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section id="learning-task" class="paper task-panel" aria-labelledby="task-title">
+      <div class="task-heading">
+        <div>
+          <p class="section-kicker">One thoughtful step at a time</p>
+          <h2 id="task-title">Sticker packs</h2>
+        </div>
+        <span id="phase-badge" class="phase-badge">Notice</span>
+      </div>
+
+      <p class="problem-statement">There are 24 stickers. Six are saved for later. The rest are shared equally across three packs. How many stickers belong in each pack?</p>
+
+      <ol class="phase-path" aria-label="Learning phases">
+        <li data-phase="notice" class="is-current"><span>1</span>Notice</li>
+        <li data-phase="plan"><span>2</span>Plan</li>
+        <li data-phase="try"><span>3</span>Try</li>
+        <li data-phase="explain"><span>4</span>Explain</li>
+      </ol>
+
+      <div class="prompt-card">
+        <p class="prompt-label">Current invitation</p>
+        <p id="phase-prompt">What quantities do you notice, and what role does each one play?</p>
+      </div>
+
+      <div class="journal" aria-labelledby="journal-title">
+        <div class="journal-title-row">
+          <h3 id="journal-title">Learning journal</h3>
+          <span id="progress-note">No attempt recorded yet</span>
+        </div>
+        <dl>
+          <div><dt>Phase</dt><dd id="journal-phase">Notice</dd></div>
+          <div><dt>Scaffolds used</dt><dd id="journal-hints">0 of 2</dd></div>
+          <div><dt>Attempt</dt><dd id="journal-attempt">Waiting</dd></div>
+          <div><dt>Reflection</dt><dd id="journal-reflection">Waiting</dd></div>
+        </dl>
+      </div>
+
+      <section class="student-thread" aria-labelledby="student-thread-title">
+        <h3 id="student-thread-title">Your learning thread</h3>
+        <article id="student-attempt-entry" class="student-entry" hidden>
+          <p class="entry-label">Your recorded approach</p>
+          <p id="student-attempt-text"></p>
+        </article>
+        <article id="student-reflection-entry" class="student-entry" hidden>
+          <p class="entry-label">Your explanation</p>
+          <p id="student-reflection-text"></p>
+          <p class="reflection-label">Reflection question</p>
+          <p id="reflection-question"></p>
+        </article>
+      </section>
+
+      <section id="parent-summary" class="parent-summary" aria-labelledby="parent-summary-title" hidden>
+        <p class="section-kicker">Privacy-minimal parent view</p>
+        <h3 id="parent-summary-title">Learning process summary</h3>
+        <dl>
+          <div><dt>Phase reached</dt><dd id="parent-phase">Notice</dd></div>
+          <div><dt>Scaffolds used</dt><dd id="parent-hints">0</dd></div>
+          <div><dt>Learning behaviors</dt><dd id="parent-behaviors">engaged-with-learning-moment</dd></div>
+        </dl>
+        <p class="privacy-note">This summary contains process signals only. Student writing stays in the learning workspace.</p>
+      </section>
+    </section>
+
+    <aside class="tool-rail" aria-labelledby="tools-title">
+      <div class="rail-heading">
+        <p class="section-kicker">Manual tool bench</p>
+        <h2 id="tools-title">Six learning tools</h2>
+        <p>These controls call the same handlers available to a compatible browser model.</p>
+      </div>
+
+      <section class="tool-card">
+        <h3>1 · Read the moment</h3>
+        <p>See phase and progress without exposing journal text.</p>
+        <button type="button" data-tool="get-learning-moment-state">Get learning state</button>
+      </section>
+
+      <form id="attempt-form" class="tool-card">
+        <h3>2 · Record an attempt</h3>
+        <label for="attempt-text">Your approach <span>1–280 characters</span></label>
+        <textarea id="attempt-text" maxlength="280" rows="3" placeholder="Describe the steps you would try…"></textarea>
+        <button type="submit">Record attempt</button>
+      </form>
+
+      <form id="hint-form" class="tool-card">
+        <h3>3 · Ask for a scaffold</h3>
+        <label for="hint-focus">Choose a focus</label>
+        <select id="hint-focus">
+          <option value="quantities">Quantities</option>
+          <option value="operation">Operation</option>
+          <option value="explanation">Explanation</option>
+        </select>
+        <button type="submit">Request hint</button>
+      </form>
+
+      <section class="tool-card">
+        <h3>4 · Move forward</h3>
+        <p>Advance one adjacent phase when you are ready.</p>
+        <button id="advance-button" type="button">Advance one phase</button>
+      </section>
+
+      <form id="understanding-form" class="tool-card">
+        <h3>5 · Check understanding</h3>
+        <label for="understanding-text">Explain why your steps fit the story <span>1–280 characters</span></label>
+        <textarea id="understanding-text" maxlength="280" rows="3" placeholder="Connect each step to the sticker story…"></textarea>
+        <button type="submit">Save reflection</button>
+      </form>
+
+      <section class="tool-card">
+        <h3>6 · Parent view</h3>
+        <p>Summarize learning behaviors without sharing student text or correctness.</p>
+        <button type="button" data-tool="show-parent-summary">Show parent summary</button>
+      </section>
+
+      <section class="trace-card" aria-labelledby="trace-title">
+        <div>
+          <h3 id="trace-title">Tool trace</h3>
+          <button id="clear-trace" class="quiet-button" type="button">Clear</button>
+        </div>
+        <p id="tool-output" class="tool-output" role="status" aria-live="polite">No tools called yet.</p>
+        <ol id="tool-trace" aria-label="Privacy-safe tool activity"></ol>
+      </section>
+    </aside>
+  </main>
+
+  <footer>
+    <p>Prototype note: browser-model connection is reported only after all six WebMCP tools register successfully.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
