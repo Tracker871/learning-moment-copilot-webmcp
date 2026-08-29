@@ -50,7 +50,7 @@ The hardest design choice was making an agent useful without turning it into an 
 - The prototype covers one synthetic learning moment for ages 10–12, not a general tutoring curriculum.
 - State lasts only for the open page; there are no accounts, saved sessions, backend, or model-generated content.
 - The manual flow, deterministic registration harness, three responsive viewports, and real page-defined WebMCP flow are locally verified in the ChatGPT in-app browser. A Chrome 149+ and public-hosted replay remain pending.
-- Public-hosted WebMCP replay, the demo recording, challenge eligibility review, and Devpost submission remain pending external steps.
+- Public-hosted WebMCP replay, the public YouTube upload, challenge eligibility review, and Devpost submission remain pending external steps. The 2:35 English narrated MP4 itself is complete in the repository.
 
 ## Links
 

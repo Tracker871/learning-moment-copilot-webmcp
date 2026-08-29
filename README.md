@@ -99,6 +99,10 @@ The deterministic harness proves connected, pending, partial, synchronous-failur
 
 This release packet was prepared on **2026-08-29** from the existing Learning Moment Copilot WebMCP v0 prototype during the OpenAI WebMCP Challenge period. The repository and static app were published that day; remaining external steps stay explicit and pending.
 
+## Demo recording artifact
+
+The completed 2:35 English narrated MP4 is stored at [`demo/learning-moment-copilot-demo.mp4`](demo/learning-moment-copilot-demo.mp4). It uses only synthetic app content and demonstrates the honest manual Preview fallback. The required public YouTube upload remains pending because the authorized account has no existing YouTube channel.
+
 ## Publication links
 
 - Repository: https://github.com/Tracker871/learning-moment-copilot-webmcp
