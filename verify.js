@@ -61,8 +61,8 @@ function verifyReleaseFileCompleteness() {
     "Preview mode",
     "## Limitations",
     "## Challenge-period provenance",
-    "[REPOSITORY URL]",
-    "[LIVE APP URL]",
+    "https://github.com/Tracker871/learning-moment-copilot-webmcp",
+    "https://tracker871.github.io/learning-moment-copilot-webmcp/",
     "[DEMO VIDEO URL]"
   ].forEach(function (requiredText) {
     assertIncludes(readme, requiredText, "README is missing required release content: " + requiredText);
@@ -79,8 +79,8 @@ function verifyReleaseFileCompleteness() {
     "## Technical implementation",
     "## Challenges and learning",
     "## Limitations",
-    "[REPOSITORY URL]",
-    "[LIVE APP URL]",
+    "https://github.com/Tracker871/learning-moment-copilot-webmcp",
+    "https://tracker871.github.io/learning-moment-copilot-webmcp/",
     "[DEMO VIDEO URL]"
   ].forEach(function (requiredText) {
     assertIncludes(devpost, requiredText, "Devpost draft is missing required field: " + requiredText);
@@ -197,7 +197,7 @@ function verifyPublicSafetyAndTruthfulness() {
   unsupportedClaimPatterns.forEach(function (pattern) {
     assert(!pattern.test(publicSource), "public copy contains an unsupported live/public claim: " + pattern);
   });
-  ["[REPOSITORY URL]", "[LIVE APP URL]", "[DEMO VIDEO URL]"].forEach(function (placeholder) {
+  ["[DEMO VIDEO URL]"].forEach(function (placeholder) {
     assert((publicSource.match(new RegExp(placeholder.replace(/[\[\]]/g, "\\$&"), "g")) || []).length >= 2, "pending link placeholder is not consistently preserved: " + placeholder);
   });
 

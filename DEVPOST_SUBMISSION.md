@@ -1,6 +1,6 @@
 # Devpost Submission Draft — Learning Moment Copilot
 
-Draft status: local release candidate prepared on 2026-08-29. The six page-defined tools and canonical flow were verified in the ChatGPT in-app browser. Repository publication, public-hosted replay, video recording, and Devpost submission remain pending.
+Draft status: release candidate prepared and published on 2026-08-29. The six page-defined tools and canonical flow were verified in the ChatGPT in-app browser; the public repository and hosted manual Preview experience are live. Public-hosted WebMCP replay, video recording, and Devpost submission remain pending.
 
 ## Title
 
@@ -50,10 +50,10 @@ The hardest design choice was making an agent useful without turning it into an 
 - The prototype covers one synthetic learning moment for ages 10–12, not a general tutoring curriculum.
 - State lasts only for the open page; there are no accounts, saved sessions, backend, or model-generated content.
 - The manual flow, deterministic registration harness, three responsive viewports, and real page-defined WebMCP flow are locally verified in the ChatGPT in-app browser. A Chrome 149+ and public-hosted replay remain pending.
-- Public hosting, the demo recording, challenge eligibility review, and Devpost submission remain pending external steps.
+- Public-hosted WebMCP replay, the demo recording, challenge eligibility review, and Devpost submission remain pending external steps.
 
 ## Links
 
-- Repository: [REPOSITORY URL]
-- Live app: [LIVE APP URL]
+- Repository: https://github.com/Tracker871/learning-moment-copilot-webmcp
+- Live app: https://tracker871.github.io/learning-moment-copilot-webmcp/
 - Demo video: [DEMO VIDEO URL]

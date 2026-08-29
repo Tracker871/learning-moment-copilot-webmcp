@@ -4,7 +4,7 @@
 
 Learning Moment Copilot is a dependency-free WebMCP learning workspace for one synthetic sticker-pack problem. It guides a learner through **Notice → Plan → Try → Explain** while refusing to compute, reveal, validate, or grade the final numeric answer.
 
-Release status: the static app, deterministic harness, three responsive viewports, and the canonical six-call flow through real page-defined WebMCP tools are locally verified. Public hosting, a public-hosted judge replay, a demo video, and Devpost submission are still pending.
+Release status: the static app, deterministic harness, three responsive viewports, and the canonical six-call flow through real page-defined WebMCP tools are locally verified. The public repository and zero-cost GitHub Pages app are live; a public-hosted WebMCP judge replay, demo video, and Devpost submission are still pending.
 
 ## Problem
 
@@ -92,17 +92,17 @@ The deterministic harness proves connected, pending, partial, synchronous-failur
 
 - One synthetic word problem and one short-lived in-memory learning moment only.
 - No saved sessions, accounts, model-generated tutoring, free-form task import, or production moderation.
-- Public-hosted WebMCP behavior, Chrome replay, public hosting, video playback, and Devpost review require separate observation outside this local release packet.
+- Public-hosted WebMCP behavior, Chrome replay, video playback, and Devpost review require separate observation outside this local release packet. The hosted manual Preview experience is verified.
 - Manual controls demonstrate the handler contract but do not claim that a browser agent is connected.
 
 ## Challenge-period provenance
 
-This release packet was prepared on **2026-08-29** from the existing Learning Moment Copilot WebMCP v0 prototype during the OpenAI WebMCP Challenge period. It contains only local pre-publication evidence and keeps all external publication steps explicit and pending.
+This release packet was prepared on **2026-08-29** from the existing Learning Moment Copilot WebMCP v0 prototype during the OpenAI WebMCP Challenge period. The repository and static app were published that day; remaining external steps stay explicit and pending.
 
-## Pending publication links
+## Publication links
 
-- Repository: [REPOSITORY URL]
-- Live app: [LIVE APP URL]
+- Repository: https://github.com/Tracker871/learning-moment-copilot-webmcp
+- Live app: https://tracker871.github.io/learning-moment-copilot-webmcp/
 - Demo video: [DEMO VIDEO URL]
 
 ## License
